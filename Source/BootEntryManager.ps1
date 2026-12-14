@@ -1,5 +1,5 @@
 # BootEntryManager.ps1
-# Version: 10.0.0
+# Version: 10.0.1
 # Purpose: Manage Windows Boot Manager entries (rename, delete, set default)
 # Changes in 2.0.0:
 # - Finalized menu-first then entries output layout.
@@ -42,7 +42,7 @@ $ErrorActionPreference = "Stop"
 # --- SHARED MODULES INTEGRATION ----------------------------------------------
 $sharedModulesRoot = Join-Path $PSScriptRoot "..\..\LCM_Shared\Modules"
 if (-not (Test-Path -LiteralPath $sharedModulesRoot)) {
-    $sharedModulesRoot = "D:\Git_Repositories\LCM_Shared\Modules"
+    $sharedModulesRoot = "$($env:Git_Root)\LCM_Shared\Modules"
 }
 
 $loggingMod = Join-Path $sharedModulesRoot "Logging.psm1"

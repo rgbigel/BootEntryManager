@@ -4,7 +4,7 @@ Module: Changelog.md
 Purpose: Record of version changes, fixes, and enhancements for BootEntryManager.
 Path: docs/Changelog.md
 Authors: Rolf
-Version: 10.0.0
+Version: 10.0.1
 Changelog:
 - 2026-08-21: Bumped version to 2.0.1 and synchronized LCM baseline.
 - 2026-08-16: Initial changelog created.
@@ -23,5 +23,5 @@ created: 2026-08-16
 ## [1.0.0] - 2026-08-16
 ### Added
 - Initial onboarding into Lifecycle Model (LCM) governance ecosystem.
-- Configured immutable core rule junctions and local override manifests.
+- Configured immutable core rule links and local override manifests.
 - Instantiated readiness validation suite.

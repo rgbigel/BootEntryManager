@@ -1,1 +1,1 @@
-<!-- Governed by root LCM standard: D:\Git_Repositories\GEMINI.md -->
+<!-- Governed by root LCM standard: GEMINI.md -->

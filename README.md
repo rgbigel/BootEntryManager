@@ -1,6 +1,6 @@
 # BootEntryManager
 
-Version: 10.0.0 (LCM Governed 10.0.0)
+Version: 10.0.1 (LCM Governed 10.0.0)
 
 Windows Boot Configuration Data (BCD) management and menu configuration utility written in PowerShell.
 
@@ -27,7 +27,7 @@ Windows Boot Configuration Data (BCD) management and menu configuration utility 
 - **Operating System**: Windows 10/11 x64 (UEFI / GPT recommended)
 - **PowerShell**: PowerShell 7 (`pwsh.exe` 7.0+) or Windows PowerShell 5.1
 - **Git**: Git for Windows
-- **Filesystem**: NTFS filesystem (directory junctions & hardlinks)
+- **Filesystem**: NTFS filesystem (directory links & hardlinks)
 - **Privileges**: Administrator privileges required to access and modify the BCD store via `bcdedit.exe`
 
 ---
