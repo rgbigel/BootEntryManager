@@ -11,8 +11,8 @@ Changelog:
 
 ---
 title: BootEntryManager Changelog
-updated: 2026-08-21
-created: 2026-08-16
+updated: 2026-08-21 00:00:00
+created: 2026-08-16 00:00:00
 ---
 
 ## [2.0.1] - 2026-08-21

@@ -4,7 +4,7 @@ Module: docs/Requirements.md
 Authors: Rolf, BootEntryManager Architecture Team  
 Version: 10.0.0
 Status: Authoritative Specification  
-Date: 2026-08-16  
+Date: 2026-08-16 00:00:00  
 
 ---
 

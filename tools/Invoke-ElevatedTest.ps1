@@ -4,7 +4,7 @@ Purpose: Runs Pester test suites with automatic Administrator elevation handoff 
 Path: tools/Invoke-ElevatedTest.ps1
 Authors: Rolf, LCM_AI Engine
 Version: 10.0.0
-Date: 2026-08-16
+Date: 2026-08-16 00:00:00
 Changelog:
 - 2026-08-16: Initial standardized implementation of elevated test runner with JSON evidence streaming.
 #>
