@@ -2,18 +2,11 @@
 
 ## Repository Layout
 - `Source\BootEntryManager.ps1` contains the runtime script.
-- `BootEntryManager_Install.ps1` installs the runtime script into a cmd target folder.
+- The DoT launcher starts the runtime script from the repository.
 
-## Installation Script
+## Installation
 
-### `BootEntryManager_Install.ps1`
-- Parameter:
-  - `cmd_location` (default: `D:\OneDrive\cmd`)
-- Source path used by installer:
-  - `<repo_root>\Source\BootEntryManager.ps1`
-- Install target path:
-  - `<cmd_location>\BootEntryManager.ps1`
-- Existing target script is overwritten.
+Nothing to install (CRP-510): the DoT launcher `BootEntryManager.cmd` starts `Source/BootEntryManager.ps1`.
 
 ## Script
 - Name: `BootEntryManager.ps1`

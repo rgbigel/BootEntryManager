@@ -15,7 +15,6 @@ Windows Boot Configuration Data (BCD) management and menu configuration utility 
 ## Repository Layout
 
 - `Source/BootEntryManager.ps1`: Main interactive runtime script.
-- `BootEntryManager_Install.ps1`: Installer script to deploy `BootEntryManager.ps1` into a target command directory.
 - `tests/BootEntryManager.Tests.ps1`: Pester contract and parser test suite (zero reboot execution).
 - `docs/`: Comprehensive architecture, requirements, and LCM governance documentation.
 - `tools/`: Quality gates, elevated test runners, and readiness verification scripts.
@@ -47,10 +46,7 @@ pwsh -File .\Source\BootEntryManager.ps1 -LoadBackupFileName "20260815 1430 Win1
 ```
 
 ### Installation
-Deploy to a custom tools directory (default: `D:\OneDrive\cmd`):
-```powershell
-pwsh -File .\BootEntryManager_Install.ps1 -cmd_location "D:\OneDrive\cmd"
-```
+Nothing to install (CRP-510): the DoT launcher `BootEntryManager.cmd` starts the script in this repository.
 
 ---
 

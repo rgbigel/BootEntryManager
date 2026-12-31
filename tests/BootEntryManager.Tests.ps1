@@ -11,14 +11,6 @@ Describe "BootEntryManager Script Contracts & AST Integrity" {
         $ast | Should -Not -BeNullOrEmpty
     }
 
-    It "parses BootEntryManager_Install.ps1 without syntax errors" {
-        $installScript = Join-Path $PSScriptRoot '..\BootEntryManager_Install.ps1'
-        $errors = $null
-        $tokens = $null
-        $ast = [System.Management.Automation.Language.Parser]::ParseFile($installScript, [ref]$tokens, [ref]$errors)
-        $errors.Count | Should -Be 0
-    }
-
     It "defines mandatory parameters on BootEntryManager.ps1" {
         $sourceScript = Join-Path $PSScriptRoot '..\Source\BootEntryManager.ps1'
         $ast = [System.Management.Automation.Language.Parser]::ParseFile($sourceScript, [ref]$null, [ref]$null)
